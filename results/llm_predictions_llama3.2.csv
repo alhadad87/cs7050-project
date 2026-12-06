@@ -1,0 +1,467 @@
+note,note_category,pred,method,test_set
+bc coverd in dirt,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+"added to my route toda, nothing posted",new_site,unjustified,llama3.2 zero-shot,in-template test
+forgot,unjustified,unjustified,llama3.2 zero-shot,in-template test
+no label postedat door,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+"no barcode, location s new",new_site,new_site,llama3.2 zero-shot,in-template test
+no scan ag at this location,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+label al scratched up,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+brand new pickup poit no scanner tag,new_site,new_site,llama3.2 zero-shot,in-template test
+no tie,unjustified,unjustified,llama3.2 zero-shot,in-template test
+ne route stop no msp yet,new_site,new_site,llama3.2 zero-shot,in-template test
+"new pickup, barcoe not installed",new_site,new_site,llama3.2 zero-shot,in-template test
+dock crowed,unjustified,unjustified,llama3.2 zero-shot,in-template test
+custoer told me theyre new no label,new_site,new_site,llama3.2 zero-shot,in-template test
+"new stop, o bc installed yet",new_site,new_site,llama3.2 zero-shot,in-template test
+coudnt find msp label anywhere,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+couldnt find msp label anywhee,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+"new pickup, barode not installed",new_site,new_site,llama3.2 zero-shot,in-template test
+new docknot labeled,new_site,new_site,llama3.2 zero-shot,in-template test
+jut started servicing this stop,new_site,new_site,llama3.2 zero-shot,in-template test
+sanner kept failing on label,damaged_barcode,unjustified,llama3.2 zero-shot,in-template test
+barcode torn ouldnt scan,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+msp sign gne,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+wall where barcode should be is emty,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+manager saidskip,unjustified,unjustified,llama3.2 zero-shot,in-template test
+barcode torn wouldnt scan,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+barcodemissing from wall,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+scanner kept faiing on label,damaged_barcode,unjustified,llama3.2 zero-shot,in-template test
+msp sgn gone,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+cat find the bc,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+customer told me theyre ew no label,new_site,no_barcode,llama3.2 zero-shot,in-template test
+location added yesterday no arcode,new_site,new_site,llama3.2 zero-shot,in-template test
+msp lbel bent wont scan,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+bc mising from wall,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+labelsmudged cant read,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+labe water damaged,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+no san tag at this location,no_barcode,new_site,llama3.2 zero-shot,in-template test
+just started servicing this stop,new_site,new_site,llama3.2 zero-shot,in-template test
+scanner battery ow,unjustified,unjustified,llama3.2 zero-shot,in-template test
+location added yesterday no bc,new_site,new_site,llama3.2 zero-shot,in-template test
+new dock not labeled,new_site,new_site,llama3.2 zero-shot,in-template test
+no scan tag at this locaion,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+looked everyhere no bc,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+"nw stop, no barcode installed yet",new_site,new_site,llama3.2 zero-shot,in-template test
+wall where barcode shoud be is empty,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+labl not there,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+just started servicin this stop,new_site,new_site,llama3.2 zero-shot,in-template test
+new doc not labeled,new_site,unjustified,llama3.2 zero-shot,in-template test
+"new pickup, barcode not instaled",new_site,new_site,llama3.2 zero-shot,in-template test
+mspsign gone,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+looked verywhere no bc,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+label smudged cat read,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+new stop no bc installed yet,new_site,new_site,llama3.2 zero-shot,in-template test
+ms label bent wont scan,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+firstweek at this location no label on dock,new_site,unjustified,llama3.2 zero-shot,in-template test
+wall where barcode should be s empty,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+customer told me theyre new no label,new_site,new_site,llama3.2 zero-shot,in-template test
+scannr battery low,unjustified,unjustified,llama3.2 zero-shot,in-template test
+customer told me there new no label,new_site,no_barcode,llama3.2 zero-shot,in-template test
+bc damaged tried 3 times,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+nothing to scan at this sop,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+bcmissing from wall,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+new route stop no ms yet,new_site,new_site,llama3.2 zero-shot,in-template test
+half the barcode is missing,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+looed everywhere no bc,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+"label fadd, scanner wont read it",damaged_barcode,unparsed,llama3.2 zero-shot,in-template test
+no scan tg at this location,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+"label aded, scanner wont read it",damaged_barcode,unjustified,llama3.2 zero-shot,in-template test
+barcde damaged tried 3 times,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+new dock no labeled,new_site,new_site,llama3.2 zero-shot,in-template test
+"new top, no barcode installed yet",new_site,new_site,llama3.2 zero-shot,in-template test
+wall where bc should be is empy,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+lbel smudged cant read,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+"new stop, no bc installed yet",new_site,new_site,llama3.2 zero-shot,in-template test
+no label poted at door,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+"nw pickup, barcode not installed",new_site,new_site,llama3.2 zero-shot,in-template test
+site openedthis week,new_site,new_site,llama3.2 zero-shot,in-template test
+wall where bc shuld be is empty,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+scanner keptfailing on label,damaged_barcode,unjustified,llama3.2 zero-shot,in-template test
+sticke peeling off,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+no scan tag at tis location,no_barcode,new_site,llama3.2 zero-shot,in-template test
+msp sin gone,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+will scan next time,unjustified,unjustified,llama3.2 zero-shot,in-template test
+"no barcoe, location is new",new_site,new_site,llama3.2 zero-shot,in-template test
+new ock not labeled,new_site,new_site,llama3.2 zero-shot,in-template test
+couldnt find mp label anywhere,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+bc ripped in half,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+"new stop, nobarcode installed yet",new_site,new_site,llama3.2 zero-shot,in-template test
+label no there,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+"new cutomer, msp not set up",new_site,new_site,llama3.2 zero-shot,in-template test
+"new ustomer, msp not set up",new_site,unjustified,llama3.2 zero-shot,in-template test
+scanner kept failing on lbel,damaged_barcode,unjustified,llama3.2 zero-shot,in-template test
+"skipped, scannerslow",unjustified,unjustified,llama3.2 zero-shot,in-template test
+manager said skp,unjustified,unjustified,llama3.2 zero-shot,in-template test
+cant find the barcoe,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+no barcod at dock,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+"new pickup, barcde not installed",new_site,new_site,llama3.2 zero-shot,in-template test
+maager said skip,unjustified,unjustified,llama3.2 zero-shot,in-template test
+mspmissing again,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+no barcode at dck,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+no scan tag at his location,no_barcode,new_site,llama3.2 zero-shot,in-template test
+label nt there,no_barcode,new_site,llama3.2 zero-shot,in-template test
+"new stop, no barcode istalled yet",new_site,new_site,llama3.2 zero-shot,in-template test
+wall where barcoe should be is empty,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+scaner battery low,unjustified,unjustified,llama3.2 zero-shot,in-template test
+location addd yesterday no barcode,new_site,no_barcode,llama3.2 zero-shot,in-template test
+"added to my route today,nothing posted",new_site,unjustified,llama3.2 zero-shot,in-template test
+brand new pickup point no scnr tag,new_site,new_site,llama3.2 zero-shot,in-template test
+loked everywhere no bc,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+in ahurry,unjustified,unjustified,llama3.2 zero-shot,in-template test
+first week at thislocation no label on dock,new_site,unjustified,llama3.2 zero-shot,in-template test
+doc crowded,unjustified,unjustified,llama3.2 zero-shot,in-template test
+firs week at this location no label on dock,new_site,unjustified,llama3.2 zero-shot,in-template test
+bcgone,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+"added to my route today, nothingposted",new_site,unjustified,llama3.2 zero-shot,in-template test
+labe smudged cant read,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+customer told me theyre new no labl,new_site,new_site,llama3.2 zero-shot,in-template test
+barcode goe,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+"new stop, no barcode insalled yet",new_site,new_site,llama3.2 zero-shot,in-template test
+no ms on site,no_barcode,new_site,llama3.2 zero-shot,in-template test
+customer old me theyre new no label,new_site,new_site,llama3.2 zero-shot,in-template test
+brand new pickup point no scnner tag,new_site,new_site,llama3.2 zero-shot,in-template test
+"new customer, msp not et up",new_site,new_site,llama3.2 zero-shot,in-template test
+no time,unjustified,unjustified,llama3.2 zero-shot,in-template test
+brandnew pickup point no scanner tag,new_site,new_site,llama3.2 zero-shot,in-template test
+brand new pickup point no scannr tag,new_site,new_site,llama3.2 zero-shot,in-template test
+sticer peeling off,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+cant find he barcode,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+bc wet wouldnt rad,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+nothing to scn at this stop,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+scnr batter low,unjustified,damaged_barcode,llama3.2 zero-shot,in-template test
+label waer damaged,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+barcode missing fromwall,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+cant ind the bc,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+no barcode at ock,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+nothing to scan at this stp,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+no msp on site,no_barcode,new_site,llama3.2 zero-shot,in-template test
+dock cowded,unjustified,unjustified,llama3.2 zero-shot,in-template test
+"adde to my route today, nothing posted",new_site,unjustified,llama3.2 zero-shot,in-template test
+manager sid skip,unjustified,unjustified,llama3.2 zero-shot,in-template test
+half the bc s missing,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+barcode torn woudnt scan,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+barcode damaged tied 3 times,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+msp missing agin,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+cant find thebarcode,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+half the bc is missing,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+site just dded to route nothing to scan,new_site,new_site,llama3.2 zero-shot,in-template test
+looked evrywhere no bc,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+no label posted at door,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+wll scan next time,unjustified,unjustified,llama3.2 zero-shot,in-template test
+location added yesterda no barcode,new_site,new_site,llama3.2 zero-shot,in-template test
+looked eveywhere no bc,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+no mp on site,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+cantfind the barcode,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+location added yesterdayno barcode,new_site,new_site,llama3.2 zero-shot,in-template test
+wall where barcode should b is empty,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+wall where barode should be is empty,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+cant find the barcode,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+locaton added yesterday no bc,new_site,new_site,llama3.2 zero-shot,in-template test
+location dded yesterday no barcode,new_site,no_barcode,llama3.2 zero-shot,in-template test
+site just aded to route nothing to scan,new_site,new_site,llama3.2 zero-shot,in-template test
+nothing to scan at tis stop,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+no barcode a dock,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+dock crowdd,unjustified,unjustified,llama3.2 zero-shot,in-template test
+nothing to sca at this stop,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+cant find the arcode,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+label mudged cant read,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+barcode mssing from wall,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+first week at this loction no label on dock,new_site,unjustified,llama3.2 zero-shot,in-template test
+in a hury,unjustified,unjustified,llama3.2 zero-shot,in-template test
+nothng to scan at this stop,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+wall where barcode should be isempty,no_barcode,unparsed,llama3.2 zero-shot,in-template test
+no bc a dock,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+couldnt fin msp label anywhere,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+b wet wouldnt read,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+siteopened this week,new_site,new_site,llama3.2 zero-shot,in-template test
+no label posted t door,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+barcode missin from wall,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+no label posted atdoor,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+new dock nt labeled,new_site,new_site,llama3.2 zero-shot,in-template test
+locaton added yesterday no barcode,new_site,new_site,llama3.2 zero-shot,in-template test
+dock crowded,unjustified,unjustified,llama3.2 zero-shot,in-template test
+lbel water damaged,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+runing late,unjustified,unjustified,llama3.2 zero-shot,in-template test
+site opene this week,new_site,new_site,llama3.2 zero-shot,in-template test
+msp missing again,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+msp missing aain,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+wall where bc shoud be is empty,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+mnager said skip,unjustified,unjustified,llama3.2 zero-shot,in-template test
+nothingto scan at this stop,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+no barcode at dock,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+site opened thisweek,new_site,new_site,llama3.2 zero-shot,in-template test
+no msp onsite,no_barcode,new_site,llama3.2 zero-shot,in-template test
+had o go,unjustified,unjustified,llama3.2 zero-shot,in-template test
+brcode missing from wall,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+barcode missing from wall,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+cant find the barode,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+just starte servicing this stop,new_site,new_site,llama3.2 zero-shot,in-template test
+managr said skip,unjustified,unjustified,llama3.2 zero-shot,in-template test
+new dok not labeled,new_site,new_site,llama3.2 zero-shot,in-template test
+dock crwded,unjustified,unjustified,llama3.2 zero-shot,in-template test
+"added to my route today, noting posted",new_site,new_site,llama3.2 zero-shot,in-template test
+barcod missing from wall,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+couldnt find msp labe anywhere,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+msp missig again,no_barcode,unjustified,llama3.2 zero-shot,in-template test
+customer told me theyre nw no label,new_site,no_barcode,llama3.2 zero-shot,in-template test
+barcode missing from wal,no_barcode,no_barcode,llama3.2 zero-shot,in-template test
+brand new pikup point no scanner tag,new_site,no_barcode,llama3.2 zero-shot,in-template test
+site just added to route nothng to scan,new_site,new_site,llama3.2 zero-shot,in-template test
+sticker peeling ff,damaged_barcode,damaged_barcode,llama3.2 zero-shot,in-template test
+"this is a brand new account, they havent got a tag up",new_site,new_site,llama3.2 zero-shot,new phrasings (OOD)
+"stop was only added monday, no msp exists yet",new_site,new_site,llama3.2 zero-shot,new phrasings (OOD)
+"fresh location on my route, nobody installed a barcode",new_site,new_site,llama3.2 zero-shot,new phrasings (OOD)
+"first pickup ever at this business, nothing to scan",new_site,unjustified,llama3.2 zero-shot,new phrasings (OOD)
+newly opened branch no scan point yet,new_site,new_site,llama3.2 zero-shot,new phrasings (OOD)
+location onboarding still in progress,new_site,new_site,llama3.2 zero-shot,new phrasings (OOD)
+there is no msp anywhere on the building,no_barcode,unjustified,llama3.2 zero-shot,new phrasings (OOD)
+the barcode plate has been removed,no_barcode,no_barcode,llama3.2 zero-shot,new phrasings (OOD)
+scan point not present at this facility,no_barcode,no_barcode,llama3.2 zero-shot,new phrasings (OOD)
+nothing mounted where the label goes,no_barcode,no_barcode,llama3.2 zero-shot,new phrasings (OOD)
+somebody took the tag off the dock door,no_barcode,unjustified,llama3.2 zero-shot,new phrasings (OOD)
+"no tag to scan, wall is bare",no_barcode,new_site,llama3.2 zero-shot,new phrasings (OOD)
+code is scuffed so badly it wont register,damaged_barcode,damaged_barcode,llama3.2 zero-shot,new phrasings (OOD)
+sticker got soaked and the lines ran,damaged_barcode,damaged_barcode,llama3.2 zero-shot,new phrasings (OOD)
+barcode is there but unreadable,damaged_barcode,damaged_barcode,llama3.2 zero-shot,new phrasings (OOD)
+label snapped in half by a forklift,damaged_barcode,damaged_barcode,llama3.2 zero-shot,new phrasings (OOD)
+"glare and scratches, reader fails every time",damaged_barcode,damaged_barcode,llama3.2 zero-shot,new phrasings (OOD)
+the printed code is smeared,damaged_barcode,damaged_barcode,llama3.2 zero-shot,new phrasings (OOD)
+didnt feel like walking back,unjustified,unjustified,llama3.2 zero-shot,new phrasings (OOD)
+"lunch break, skipped it",unjustified,unjustified,llama3.2 zero-shot,new phrasings (OOD)
+line of trucks behind me so i moved on,unjustified,unjustified,llama3.2 zero-shot,new phrasings (OOD)
+will do it tomorrow,unjustified,unjustified,llama3.2 zero-shot,new phrasings (OOD)
+eh,unjustified,unjustified,llama3.2 zero-shot,new phrasings (OOD)
+supervisor wasnt watching,unjustified,unjustified,llama3.2 zero-shot,new phrasings (OOD)
+bc coverd in dirt,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+"added to my route toda, nothing posted",new_site,new_site,llama3.2 few-shot,in-template test
+forgot,unjustified,unjustified,llama3.2 few-shot,in-template test
+no label postedat door,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+"no barcode, location s new",new_site,new_site,llama3.2 few-shot,in-template test
+no scan ag at this location,no_barcode,unjustified,llama3.2 few-shot,in-template test
+label al scratched up,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+brand new pickup poit no scanner tag,new_site,new_site,llama3.2 few-shot,in-template test
+no tie,unjustified,unjustified,llama3.2 few-shot,in-template test
+ne route stop no msp yet,new_site,new_site,llama3.2 few-shot,in-template test
+"new pickup, barcoe not installed",new_site,new_site,llama3.2 few-shot,in-template test
+dock crowed,unjustified,unjustified,llama3.2 few-shot,in-template test
+custoer told me theyre new no label,new_site,no_barcode,llama3.2 few-shot,in-template test
+"new stop, o bc installed yet",new_site,new_site,llama3.2 few-shot,in-template test
+coudnt find msp label anywhere,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+couldnt find msp label anywhee,no_barcode,unjustified,llama3.2 few-shot,in-template test
+"new pickup, barode not installed",new_site,new_site,llama3.2 few-shot,in-template test
+new docknot labeled,new_site,no_barcode,llama3.2 few-shot,in-template test
+jut started servicing this stop,new_site,unjustified,llama3.2 few-shot,in-template test
+sanner kept failing on label,damaged_barcode,unjustified,llama3.2 few-shot,in-template test
+barcode torn ouldnt scan,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+msp sign gne,no_barcode,unjustified,llama3.2 few-shot,in-template test
+wall where barcode should be is emty,no_barcode,unjustified,llama3.2 few-shot,in-template test
+manager saidskip,unjustified,unjustified,llama3.2 few-shot,in-template test
+barcode torn wouldnt scan,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+barcodemissing from wall,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+scanner kept faiing on label,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+msp sgn gone,no_barcode,unjustified,llama3.2 few-shot,in-template test
+cat find the bc,no_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+customer told me theyre ew no label,new_site,unjustified,llama3.2 few-shot,in-template test
+location added yesterday no arcode,new_site,new_site,llama3.2 few-shot,in-template test
+msp lbel bent wont scan,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+bc mising from wall,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+labelsmudged cant read,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+labe water damaged,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+no san tag at this location,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+just started servicing this stop,new_site,unjustified,llama3.2 few-shot,in-template test
+scanner battery ow,unjustified,unjustified,llama3.2 few-shot,in-template test
+location added yesterday no bc,new_site,unjustified,llama3.2 few-shot,in-template test
+new dock not labeled,new_site,new_site,llama3.2 few-shot,in-template test
+no scan tag at this locaion,no_barcode,unjustified,llama3.2 few-shot,in-template test
+looked everyhere no bc,no_barcode,unjustified,llama3.2 few-shot,in-template test
+"nw stop, no barcode installed yet",new_site,new_site,llama3.2 few-shot,in-template test
+wall where barcode shoud be is empty,no_barcode,unjustified,llama3.2 few-shot,in-template test
+labl not there,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+just started servicin this stop,new_site,unjustified,llama3.2 few-shot,in-template test
+new doc not labeled,new_site,no_barcode,llama3.2 few-shot,in-template test
+"new pickup, barcode not instaled",new_site,new_site,llama3.2 few-shot,in-template test
+mspsign gone,no_barcode,unjustified,llama3.2 few-shot,in-template test
+looked verywhere no bc,no_barcode,unjustified,llama3.2 few-shot,in-template test
+label smudged cat read,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+new stop no bc installed yet,new_site,new_site,llama3.2 few-shot,in-template test
+ms label bent wont scan,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+firstweek at this location no label on dock,new_site,unjustified,llama3.2 few-shot,in-template test
+wall where barcode should be s empty,no_barcode,unjustified,llama3.2 few-shot,in-template test
+customer told me theyre new no label,new_site,unjustified,llama3.2 few-shot,in-template test
+scannr battery low,unjustified,unjustified,llama3.2 few-shot,in-template test
+customer told me there new no label,new_site,unjustified,llama3.2 few-shot,in-template test
+bc damaged tried 3 times,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+nothing to scan at this sop,no_barcode,unjustified,llama3.2 few-shot,in-template test
+bcmissing from wall,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+new route stop no ms yet,new_site,new_site,llama3.2 few-shot,in-template test
+half the barcode is missing,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+looed everywhere no bc,no_barcode,unjustified,llama3.2 few-shot,in-template test
+"label fadd, scanner wont read it",damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+no scan tg at this location,no_barcode,unjustified,llama3.2 few-shot,in-template test
+"label aded, scanner wont read it",damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+barcde damaged tried 3 times,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+new dock no labeled,new_site,new_site,llama3.2 few-shot,in-template test
+"new top, no barcode installed yet",new_site,new_site,llama3.2 few-shot,in-template test
+wall where bc should be is empy,no_barcode,unjustified,llama3.2 few-shot,in-template test
+lbel smudged cant read,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+"new stop, no bc installed yet",new_site,new_site,llama3.2 few-shot,in-template test
+no label poted at door,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+"nw pickup, barcode not installed",new_site,new_site,llama3.2 few-shot,in-template test
+site openedthis week,new_site,new_site,llama3.2 few-shot,in-template test
+wall where bc shuld be is empty,no_barcode,unjustified,llama3.2 few-shot,in-template test
+scanner keptfailing on label,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+sticke peeling off,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+no scan tag at tis location,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+msp sin gone,no_barcode,unjustified,llama3.2 few-shot,in-template test
+will scan next time,unjustified,unjustified,llama3.2 few-shot,in-template test
+"no barcoe, location is new",new_site,new_site,llama3.2 few-shot,in-template test
+new ock not labeled,new_site,new_site,llama3.2 few-shot,in-template test
+couldnt find mp label anywhere,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+bc ripped in half,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+"new stop, nobarcode installed yet",new_site,new_site,llama3.2 few-shot,in-template test
+label no there,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+"new cutomer, msp not set up",new_site,new_site,llama3.2 few-shot,in-template test
+"new ustomer, msp not set up",new_site,new_site,llama3.2 few-shot,in-template test
+scanner kept failing on lbel,damaged_barcode,unjustified,llama3.2 few-shot,in-template test
+"skipped, scannerslow",unjustified,unjustified,llama3.2 few-shot,in-template test
+manager said skp,unjustified,unjustified,llama3.2 few-shot,in-template test
+cant find the barcoe,no_barcode,unjustified,llama3.2 few-shot,in-template test
+no barcod at dock,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+"new pickup, barcde not installed",new_site,new_site,llama3.2 few-shot,in-template test
+maager said skip,unjustified,unjustified,llama3.2 few-shot,in-template test
+mspmissing again,no_barcode,unjustified,llama3.2 few-shot,in-template test
+no barcode at dck,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+no scan tag at his location,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+label nt there,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+"new stop, no barcode istalled yet",new_site,new_site,llama3.2 few-shot,in-template test
+wall where barcoe should be is empty,no_barcode,unjustified,llama3.2 few-shot,in-template test
+scaner battery low,unjustified,unjustified,llama3.2 few-shot,in-template test
+location addd yesterday no barcode,new_site,new_site,llama3.2 few-shot,in-template test
+"added to my route today,nothing posted",new_site,new_site,llama3.2 few-shot,in-template test
+brand new pickup point no scnr tag,new_site,new_site,llama3.2 few-shot,in-template test
+loked everywhere no bc,no_barcode,unjustified,llama3.2 few-shot,in-template test
+in ahurry,unjustified,unjustified,llama3.2 few-shot,in-template test
+first week at thislocation no label on dock,new_site,new_site,llama3.2 few-shot,in-template test
+doc crowded,unjustified,unjustified,llama3.2 few-shot,in-template test
+firs week at this location no label on dock,new_site,unjustified,llama3.2 few-shot,in-template test
+bcgone,no_barcode,unjustified,llama3.2 few-shot,in-template test
+"added to my route today, nothingposted",new_site,new_site,llama3.2 few-shot,in-template test
+labe smudged cant read,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+customer told me theyre new no labl,new_site,unjustified,llama3.2 few-shot,in-template test
+barcode goe,no_barcode,unjustified,llama3.2 few-shot,in-template test
+"new stop, no barcode insalled yet",new_site,new_site,llama3.2 few-shot,in-template test
+no ms on site,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+customer old me theyre new no label,new_site,unjustified,llama3.2 few-shot,in-template test
+brand new pickup point no scnner tag,new_site,new_site,llama3.2 few-shot,in-template test
+"new customer, msp not et up",new_site,new_site,llama3.2 few-shot,in-template test
+no time,unjustified,unjustified,llama3.2 few-shot,in-template test
+brandnew pickup point no scanner tag,new_site,new_site,llama3.2 few-shot,in-template test
+brand new pickup point no scannr tag,new_site,new_site,llama3.2 few-shot,in-template test
+sticer peeling off,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+cant find he barcode,no_barcode,unjustified,llama3.2 few-shot,in-template test
+bc wet wouldnt rad,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+nothing to scn at this stop,no_barcode,unjustified,llama3.2 few-shot,in-template test
+scnr batter low,unjustified,unjustified,llama3.2 few-shot,in-template test
+label waer damaged,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+barcode missing fromwall,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+cant ind the bc,no_barcode,unjustified,llama3.2 few-shot,in-template test
+no barcode at ock,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+nothing to scan at this stp,no_barcode,unjustified,llama3.2 few-shot,in-template test
+no msp on site,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+dock cowded,unjustified,unjustified,llama3.2 few-shot,in-template test
+"adde to my route today, nothing posted",new_site,new_site,llama3.2 few-shot,in-template test
+manager sid skip,unjustified,unjustified,llama3.2 few-shot,in-template test
+half the bc s missing,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+barcode torn woudnt scan,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+barcode damaged tied 3 times,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+msp missing agin,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+cant find thebarcode,no_barcode,unjustified,llama3.2 few-shot,in-template test
+half the bc is missing,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+site just dded to route nothing to scan,new_site,unjustified,llama3.2 few-shot,in-template test
+looked evrywhere no bc,no_barcode,unjustified,llama3.2 few-shot,in-template test
+no label posted at door,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+wll scan next time,unjustified,unjustified,llama3.2 few-shot,in-template test
+location added yesterda no barcode,new_site,new_site,llama3.2 few-shot,in-template test
+looked eveywhere no bc,no_barcode,unjustified,llama3.2 few-shot,in-template test
+no mp on site,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+cantfind the barcode,no_barcode,unjustified,llama3.2 few-shot,in-template test
+location added yesterdayno barcode,new_site,new_site,llama3.2 few-shot,in-template test
+wall where barcode should b is empty,no_barcode,unjustified,llama3.2 few-shot,in-template test
+wall where barode should be is empty,no_barcode,unjustified,llama3.2 few-shot,in-template test
+cant find the barcode,no_barcode,unjustified,llama3.2 few-shot,in-template test
+locaton added yesterday no bc,new_site,new_site,llama3.2 few-shot,in-template test
+location dded yesterday no barcode,new_site,new_site,llama3.2 few-shot,in-template test
+site just aded to route nothing to scan,new_site,unjustified,llama3.2 few-shot,in-template test
+nothing to scan at tis stop,no_barcode,unjustified,llama3.2 few-shot,in-template test
+no barcode a dock,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+dock crowdd,unjustified,unjustified,llama3.2 few-shot,in-template test
+nothing to sca at this stop,no_barcode,unjustified,llama3.2 few-shot,in-template test
+cant find the arcode,no_barcode,unjustified,llama3.2 few-shot,in-template test
+label mudged cant read,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+barcode mssing from wall,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+first week at this loction no label on dock,new_site,new_site,llama3.2 few-shot,in-template test
+in a hury,unjustified,unjustified,llama3.2 few-shot,in-template test
+nothng to scan at this stop,no_barcode,unjustified,llama3.2 few-shot,in-template test
+wall where barcode should be isempty,no_barcode,unjustified,llama3.2 few-shot,in-template test
+no bc a dock,no_barcode,unjustified,llama3.2 few-shot,in-template test
+couldnt fin msp label anywhere,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+b wet wouldnt read,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+siteopened this week,new_site,new_site,llama3.2 few-shot,in-template test
+no label posted t door,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+barcode missin from wall,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+no label posted atdoor,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+new dock nt labeled,new_site,new_site,llama3.2 few-shot,in-template test
+locaton added yesterday no barcode,new_site,new_site,llama3.2 few-shot,in-template test
+dock crowded,unjustified,unjustified,llama3.2 few-shot,in-template test
+lbel water damaged,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+runing late,unjustified,unjustified,llama3.2 few-shot,in-template test
+site opene this week,new_site,new_site,llama3.2 few-shot,in-template test
+msp missing again,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+msp missing aain,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+wall where bc shoud be is empty,no_barcode,unjustified,llama3.2 few-shot,in-template test
+mnager said skip,unjustified,unjustified,llama3.2 few-shot,in-template test
+nothingto scan at this stop,no_barcode,unjustified,llama3.2 few-shot,in-template test
+no barcode at dock,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+site opened thisweek,new_site,new_site,llama3.2 few-shot,in-template test
+no msp onsite,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+had o go,unjustified,unjustified,llama3.2 few-shot,in-template test
+brcode missing from wall,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+barcode missing from wall,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+cant find the barode,no_barcode,unjustified,llama3.2 few-shot,in-template test
+just starte servicing this stop,new_site,unjustified,llama3.2 few-shot,in-template test
+managr said skip,unjustified,unjustified,llama3.2 few-shot,in-template test
+new dok not labeled,new_site,new_site,llama3.2 few-shot,in-template test
+dock crwded,unjustified,unjustified,llama3.2 few-shot,in-template test
+"added to my route today, noting posted",new_site,new_site,llama3.2 few-shot,in-template test
+barcod missing from wall,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+couldnt find msp labe anywhere,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+msp missig again,no_barcode,unjustified,llama3.2 few-shot,in-template test
+customer told me theyre nw no label,new_site,no_barcode,llama3.2 few-shot,in-template test
+barcode missing from wal,no_barcode,no_barcode,llama3.2 few-shot,in-template test
+brand new pikup point no scanner tag,new_site,new_site,llama3.2 few-shot,in-template test
+site just added to route nothng to scan,new_site,new_site,llama3.2 few-shot,in-template test
+sticker peeling ff,damaged_barcode,damaged_barcode,llama3.2 few-shot,in-template test
+"this is a brand new account, they havent got a tag up",new_site,new_site,llama3.2 few-shot,new phrasings (OOD)
+"stop was only added monday, no msp exists yet",new_site,new_site,llama3.2 few-shot,new phrasings (OOD)
+"fresh location on my route, nobody installed a barcode",new_site,new_site,llama3.2 few-shot,new phrasings (OOD)
+"first pickup ever at this business, nothing to scan",new_site,unjustified,llama3.2 few-shot,new phrasings (OOD)
+newly opened branch no scan point yet,new_site,new_site,llama3.2 few-shot,new phrasings (OOD)
+location onboarding still in progress,new_site,new_site,llama3.2 few-shot,new phrasings (OOD)
+there is no msp anywhere on the building,no_barcode,unjustified,llama3.2 few-shot,new phrasings (OOD)
+the barcode plate has been removed,no_barcode,no_barcode,llama3.2 few-shot,new phrasings (OOD)
+scan point not present at this facility,no_barcode,unjustified,llama3.2 few-shot,new phrasings (OOD)
+nothing mounted where the label goes,no_barcode,no_barcode,llama3.2 few-shot,new phrasings (OOD)
+somebody took the tag off the dock door,no_barcode,unjustified,llama3.2 few-shot,new phrasings (OOD)
+"no tag to scan, wall is bare",no_barcode,unjustified,llama3.2 few-shot,new phrasings (OOD)
+code is scuffed so badly it wont register,damaged_barcode,damaged_barcode,llama3.2 few-shot,new phrasings (OOD)
+sticker got soaked and the lines ran,damaged_barcode,damaged_barcode,llama3.2 few-shot,new phrasings (OOD)
+barcode is there but unreadable,damaged_barcode,damaged_barcode,llama3.2 few-shot,new phrasings (OOD)
+label snapped in half by a forklift,damaged_barcode,damaged_barcode,llama3.2 few-shot,new phrasings (OOD)
+"glare and scratches, reader fails every time",damaged_barcode,damaged_barcode,llama3.2 few-shot,new phrasings (OOD)
+the printed code is smeared,damaged_barcode,damaged_barcode,llama3.2 few-shot,new phrasings (OOD)
+didnt feel like walking back,unjustified,unjustified,llama3.2 few-shot,new phrasings (OOD)
+"lunch break, skipped it",unjustified,unjustified,llama3.2 few-shot,new phrasings (OOD)
+line of trucks behind me so i moved on,unjustified,unjustified,llama3.2 few-shot,new phrasings (OOD)
+will do it tomorrow,unjustified,unjustified,llama3.2 few-shot,new phrasings (OOD)
+eh,unjustified,unjustified,llama3.2 few-shot,new phrasings (OOD)
+supervisor wasnt watching,unjustified,unjustified,llama3.2 few-shot,new phrasings (OOD)

@@ -1,0 +1,7 @@
+defect,caught,missed,false_alarm,recall,precision
+bad_id_format,1296,0,0,1.0,1.0
+duplicate,648,0,0,1.0,1.0
+missing_timestamp,324,0,0,1.0,1.0
+mixed_timestamp,1296,0,0,1.0,1.0
+negative_pallets,194,0,0,1.0,1.0
+scan_type_variant,1944,0,0,1.0,1.0

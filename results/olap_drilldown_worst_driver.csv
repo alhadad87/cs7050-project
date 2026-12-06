@@ -1,0 +1,275 @@
+driver_id,full_date,facility_id,stage_name,driver_note
+D034,2026-06-03,F0029,Pallet Load,no msp on site
+D034,2026-06-03,F0029,Origin Departure,barcode gone
+D034,2026-06-03,F0062,Pallet Load,new route stop no msp yet
+D034,2026-06-03,F0062,Origin Departure,site just added to route nothing to scan
+D034,2026-06-03,F0101,Pallet Load,barcode gone
+D034,2026-06-03,F0101,Origin Departure,no ms on site
+D034,2026-06-04,F0029,Pallet Load,nothing to scan at this stop
+D034,2026-06-04,F0029,Origin Departure,couldnt fid msp label anywhere
+D034,2026-06-04,F0051,Pallet Load,in a hurry
+D034,2026-06-04,F0051,Origin Departure,running late
+D034,2026-06-04,F0084,Pallet Load,scanner battery low
+D034,2026-06-04,F0084,Origin Departure,no time
+D034,2026-06-06,F0029,Pallet Load,barode missing from wall
+D034,2026-06-06,F0029,Origin Departure,bacode gone
+D034,2026-06-06,F0053,Pallet Load,"skipped, scanner slow"
+D034,2026-06-06,F0053,Origin Departure,running late
+D034,2026-06-06,F0070,Pallet Load,will scan next time
+D034,2026-06-06,F0070,Origin Departure,scanner battery low
+D034,2026-06-06,F0101,Pallet Load,msp missing again
+D034,2026-06-06,F0101,Origin Departure,nothing to scan at this stop
+D034,2026-06-06,F0126,Pallet Load,will scan next time
+D034,2026-06-06,F0126,Origin Departure,"skipped, scanner slow"
+D034,2026-06-07,F0029,Pallet Load,no label posted at door
+D034,2026-06-07,F0029,Origin Departure,label not there
+D034,2026-06-08,F0029,Pallet Load,bc missing from wall
+D034,2026-06-08,F0029,Origin Departure,label no there
+D034,2026-06-08,F0101,Pallet Load,barcode missing rom wall
+D034,2026-06-08,F0101,Origin Departure,nothing to scan at this stop
+D034,2026-06-09,F0062,Pallet Load,siteopened this week
+D034,2026-06-09,F0062,Origin Departure,just started servicing this stop
+D034,2026-06-09,P01,Plant Arrival,busy
+D034,2026-06-09,P01,Offload,forgot
+D034,2026-06-09,P01,Plant Departure,scanner battery low
+D034,2026-06-10,F0029,Pallet Load,cnt find the barcode
+D034,2026-06-10,F0029,Origin Departure,wall where barcode should be is empty
+D034,2026-06-11,F0101,Pallet Load,barcode missing from wall
+D034,2026-06-11,F0101,Origin Departure,barcode missing from wall
+D034,2026-06-12,F0029,Pallet Load,wall where barcode should be is empty
+D034,2026-06-12,F0029,Origin Departure,wall where barcode should be is empty
+D034,2026-06-12,F0062,Pallet Load,just started servicing this stop
+D034,2026-06-12,F0062,Origin Departure,just started servicing this stop
+D034,2026-06-13,F0062,Pallet Load,"new stop, no barcode installed yet"
+D034,2026-06-13,F0062,Origin Departure,new dock not labeled
+D034,2026-06-14,F0062,Pallet Load,"no bc, location is new"
+D034,2026-06-14,F0062,Origin Departure,"new custoer, msp not set up"
+D034,2026-06-14,F0101,Pallet Load,no msp on site
+D034,2026-06-14,F0101,Origin Departure,looked everywhere no bc
+D034,2026-06-14,P01,Plant Arrival,na
+D034,2026-06-14,P01,Offload,na
+D034,2026-06-14,P01,Plant Departure,running late
+D034,2026-06-15,F0062,Pallet Load,new dock not labeled
+D034,2026-06-15,F0062,Origin Departure,"new customer, msp not set up"
+D034,2026-06-16,F0029,Pallet Load,no label posted at door
+D034,2026-06-16,F0029,Origin Departure,msp sign gone
+D034,2026-06-16,F0062,Pallet Load,"added to my route today, nothing posted"
+D034,2026-06-16,F0062,Origin Departure,new dock ot labeled
+D034,2026-06-17,F0084,Pallet Load,"skipped, scanner slow"
+D034,2026-06-17,F0084,Origin Departure,dock crowded
+D034,2026-06-17,F0101,Pallet Load,no scan ta at this location
+D034,2026-06-17,F0101,Origin Departure,no scan tag at this location
+D034,2026-06-18,F0062,Pallet Load,site just dded to route nothing to scan
+D034,2026-06-18,F0062,Origin Departure,"added to my route today, nothing posted"
+D034,2026-06-19,F0033,Pallet Load,ok
+D034,2026-06-19,F0033,Origin Departure,
+D034,2026-06-19,F0115,Pallet Load,manager said skip
+D034,2026-06-19,F0115,Origin Departure,had to go
+D034,2026-06-20,F0062,Pallet Load,new route stop no msp yet
+D034,2026-06-20,F0062,Origin Departure,site just added to route nothing to scan
+D034,2026-06-20,F0101,Pallet Load,nothing to scan at this stop
+D034,2026-06-20,F0101,Origin Departure,no label posted at door
+D034,2026-06-21,F0062,Pallet Load,brand new pickup point no scaner tag
+D034,2026-06-21,F0062,Origin Departure,customer told me theyre ew no label
+D034,2026-06-21,F0070,Pallet Load,manager said skip
+D034,2026-06-21,F0070,Origin Departure,busy
+D034,2026-06-22,F0062,Pallet Load,location added yesterday no barcode
+D034,2026-06-22,F0062,Origin Departure,"no barcode, location is new"
+D034,2026-06-22,F0101,Pallet Load,label not there
+D034,2026-06-22,F0101,Origin Departure,wall where barcode should be is empty
+D034,2026-06-23,F0051,Pallet Load,"skiped, scnr slow"
+D034,2026-06-23,F0051,Origin Departure,
+D034,2026-06-23,F0062,Pallet Load,just started servicing this stop
+D034,2026-06-23,F0062,Origin Departure,"no barode, location is new"
+D034,2026-06-23,F0101,Pallet Load,cant find the barcode
+D034,2026-06-23,F0101,Origin Departure,looked everywhere no bc
+D034,2026-06-24,F0062,Pallet Load,new route stop no msp yet
+D034,2026-06-24,F0062,Origin Departure,"no barcode, location is new"
+D034,2026-06-24,F0101,Pallet Load,nothing to scan at this stop
+D034,2026-06-24,F0101,Origin Departure,msp missing again
+D034,2026-06-26,F0062,Pallet Load,first week at this location no label on dock
+D034,2026-06-26,F0062,Origin Departure,"new pickup, barcode not installed"
+D034,2026-06-26,F0101,Pallet Load,wall where bc should be is empty
+D034,2026-06-26,F0101,Origin Departure,barcode gone
+D034,2026-06-27,F0029,Pallet Load,no scan tag at this location
+D034,2026-06-27,F0029,Origin Departure,msp sign gone
+D034,2026-06-27,F0101,Pallet Load,looked everywhere no bc
+D034,2026-06-27,F0101,Origin Departure,looked everywhere no bc
+D034,2026-06-29,F0003,Pallet Load,ok
+D034,2026-06-29,F0003,Origin Departure,
+D034,2026-06-29,F0029,Pallet Load,couldnt find msp label anywhere
+D034,2026-06-29,F0029,Origin Departure,wall where brcode should be is empty
+D034,2026-06-30,F0101,Pallet Load,couldnt find msp label anywhere
+D034,2026-06-30,F0101,Origin Departure,no label posted at door
+D034,2026-07-02,F0051,Pallet Load,ok
+D034,2026-07-02,F0051,Origin Departure,
+D034,2026-07-02,F0062,Pallet Load,brand new pickup point no scanner tag
+D034,2026-07-02,F0062,Origin Departure,site just added to route nothing to can
+D034,2026-07-02,F0095,Pallet Load,no time
+D034,2026-07-02,F0095,Origin Departure,ok
+D034,2026-07-02,F0126,Pallet Load,hd to go
+D034,2026-07-02,F0126,Origin Departure,na
+D034,2026-07-03,F0029,Pallet Load,cant find the barcode
+D034,2026-07-03,F0029,Origin Departure,looked everywhere no bc
+D034,2026-07-04,F0029,Pallet Load,cant find the barcode
+D034,2026-07-04,F0029,Origin Departure,cant fnd the barcode
+D034,2026-07-04,F0062,Pallet Load,first week at this location no label on dock
+D034,2026-07-04,F0062,Origin Departure,"no barcode, location is new"
+D034,2026-07-04,F0083,Pallet Load,ok
+D034,2026-07-04,F0083,Origin Departure,busy
+D034,2026-07-05,F0101,Pallet Load,wall whre barcode should be is empty
+D034,2026-07-05,F0101,Origin Departure,label not there
+D034,2026-07-06,F0029,Pallet Load,barcode missing from wall
+D034,2026-07-06,F0029,Origin Departure,lael not there
+D034,2026-07-06,F0062,Pallet Load,new dock not labeled
+D034,2026-07-06,F0062,Origin Departure,customer toldme theyre new no label
+D034,2026-07-08,F0062,Pallet Load,first week at this location no label on dock
+D034,2026-07-08,F0062,Origin Departure,new route stop no sp yet
+D034,2026-07-09,F0062,Pallet Load,brand new pickup point no scanner tag
+D034,2026-07-09,F0062,Origin Departure,first week at this location no label on dock
+D034,2026-07-10,F0062,Pallet Load,first week at this location no label on dock
+D034,2026-07-10,F0062,Origin Departure,location added yesterda no barcode
+D034,2026-07-11,F0003,Pallet Load,dock crowded
+D034,2026-07-11,F0003,Origin Departure,running lae
+D034,2026-07-11,F0029,Pallet Load,msp missing again
+D034,2026-07-11,F0029,Origin Departure,no msp n site
+D034,2026-07-11,F0062,Pallet Load,"new stop, no barcode installed yet"
+D034,2026-07-11,F0062,Origin Departure,new route stop no msp yet
+D034,2026-07-11,F0129,Pallet Load,managr said skip
+D034,2026-07-11,F0129,Origin Departure,
+D034,2026-07-12,F0062,Pallet Load,first week at this location no label on dock
+D034,2026-07-12,F0062,Origin Departure,"new customer, msp not set up"
+D034,2026-07-12,F0095,Pallet Load,mnager said skip
+D034,2026-07-12,F0095,Origin Departure,na
+D034,2026-07-12,F0101,Pallet Load,label not there
+D034,2026-07-12,F0101,Origin Departure,label not there
+D034,2026-07-13,F0029,Pallet Load,cant find the barcode
+D034,2026-07-13,F0029,Origin Departure,wall where barcodeshould be is empty
+D034,2026-07-13,F0062,Pallet Load,new route stop no msp yet
+D034,2026-07-13,F0062,Origin Departure,just started servicing this stop
+D034,2026-07-13,F0115,Pallet Load,will scan next time
+D034,2026-07-13,F0115,Origin Departure,busy
+D034,2026-07-15,F0062,Pallet Load,new route stop no msp yet
+D034,2026-07-15,F0062,Origin Departure,new route stop no msp yet
+D034,2026-07-15,F0126,Pallet Load,no time
+D034,2026-07-15,F0126,Origin Departure,manager said skip
+D034,2026-07-17,F0029,Pallet Load,barcode missing from wall
+D034,2026-07-17,F0029,Origin Departure,couldnt find msp label anywhere
+D034,2026-07-17,F0062,Pallet Load,"no barcode, location is new"
+D034,2026-07-17,F0062,Origin Departure,"new stop, no barcode installed yet"
+D034,2026-07-18,F0101,Pallet Load,no scan tag at this location
+D034,2026-07-18,F0101,Origin Departure,no scan tag at this location
+D034,2026-07-20,F0062,Pallet Load,"new customer, msp not set up"
+D034,2026-07-20,F0062,Origin Departure,brand new pickup point no scanner tag
+D034,2026-07-21,F0029,Pallet Load,msp sign gone
+D034,2026-07-21,F0029,Origin Departure,bc missing from wall
+D034,2026-07-21,F0062,Pallet Load,"new stop, no barcode installed yet"
+D034,2026-07-21,F0062,Origin Departure,brand new pikup point no scanner tag
+D034,2026-07-21,F0101,Pallet Load,no label posted at dor
+D034,2026-07-21,F0101,Origin Departure,label not there
+D034,2026-07-22,F0029,Pallet Load,no scan tag at this location
+D034,2026-07-22,F0029,Origin Departure,no scan tag at this location
+D034,2026-07-22,F0084,Pallet Load,dock crowded
+D034,2026-07-22,F0084,Origin Departure,no tme
+D034,2026-07-22,F0101,Pallet Load,no scan tag at this location
+D034,2026-07-22,F0101,Origin Departure,no ms on site
+D034,2026-07-22,F0129,Pallet Load,busy
+D034,2026-07-22,F0129,Origin Departure,had to go
+D034,2026-07-24,F0029,Pallet Load,looked eveywhere no bc
+D034,2026-07-24,F0029,Origin Departure,couldnt find msp label anywhere
+D034,2026-07-24,F0062,Pallet Load,site opened this week
+D034,2026-07-24,F0062,Origin Departure,site just added to route nothing to scan
+D034,2026-07-25,F0062,Pallet Load,site opened this week
+D034,2026-07-25,F0062,Origin Departure,"new pickup, barcode not instaled"
+D034,2026-07-25,F0101,Pallet Load,msp sign gone
+D034,2026-07-25,F0101,Origin Departure,no scan tag at thislocation
+D034,2026-07-26,F0029,Pallet Load,nothing to scan at this stop
+D034,2026-07-26,F0029,Origin Departure,label not there
+D034,2026-07-27,F0062,Pallet Load,"new pickup, barcode not installed"
+D034,2026-07-27,F0062,Origin Departure,"added to my route today, nothing posted"
+D034,2026-07-29,F0029,Pallet Load,cat find the barcode
+D034,2026-07-29,F0029,Origin Departure,couldnt find msp label anywhere
+D034,2026-07-29,F0062,Pallet Load,new dock not labeled
+D034,2026-07-29,F0062,Origin Departure,new route stop no msp yet
+D034,2026-07-29,F0083,Pallet Load,running late
+D034,2026-07-29,F0083,Origin Departure,scanner battery low
+D034,2026-07-29,F0101,Pallet Load,label notthere
+D034,2026-07-29,F0101,Origin Departure,no label posted at door
+D034,2026-07-30,F0101,Pallet Load,barcode gone
+D034,2026-07-30,F0101,Origin Departure,msp missing again
+D034,2026-07-31,F0062,Pallet Load,customer told me theyre new no label
+D034,2026-07-31,F0062,Origin Departure,"added to my route today, nothing posted"
+D034,2026-08-01,F0029,Pallet Load,msp missing again
+D034,2026-08-01,F0029,Origin Departure,no bc at dock
+D034,2026-08-01,F0062,Pallet Load,new route stop no msp yet
+D034,2026-08-01,F0062,Origin Departure,brand new pickup point no scanner tag
+D034,2026-08-01,F0095,Pallet Load,forgot
+D034,2026-08-01,F0095,Origin Departure,in a hurry
+D034,2026-08-01,F0115,Pallet Load,
+D034,2026-08-01,F0115,Origin Departure,manager said skip
+D034,2026-08-03,F0062,Pallet Load,"new pickup, barcode not installed"
+D034,2026-08-03,F0062,Origin Departure,site just added to route nothing to scan
+D034,2026-08-03,F0098,Pallet Load,busy
+D034,2026-08-03,F0098,Origin Departure,manager said skip
+D034,2026-08-03,F0101,Pallet Load,couldnt find msp label anywhere
+D034,2026-08-03,F0101,Origin Departure,no scan tag at this location
+D034,2026-08-04,F0029,Pallet Load,no scan tg at this location
+D034,2026-08-04,F0029,Origin Departure,no label posted at door
+D034,2026-08-05,F0029,Pallet Load,no label posted at door
+D034,2026-08-05,F0029,Origin Departure,no scan tag at this location
+D034,2026-08-06,F0029,Pallet Load,barcode gone
+D034,2026-08-06,F0029,Origin Departure,looked everywhere no bc
+D034,2026-08-08,F0062,Pallet Load,new dock not labeled
+D034,2026-08-08,F0062,Origin Departure,location added yesterday no barcode
+D034,2026-08-09,F0029,Pallet Load,msp missing again
+D034,2026-08-09,F0029,Origin Departure,barcode gone
+D034,2026-08-11,F0029,Pallet Load,looked everywhere no bc
+D034,2026-08-11,F0029,Origin Departure,wall where barcode shuld be is empty
+D034,2026-08-14,F0101,Pallet Load,cant find the barcode
+D034,2026-08-14,F0101,Origin Departure,barcode missing from wall
+D034,2026-08-17,F0029,Pallet Load,looked everywhere no bc
+D034,2026-08-17,F0029,Origin Departure,barcode missing from wall
+D034,2026-08-19,F0029,Pallet Load,no scan tag at this location
+D034,2026-08-19,F0029,Origin Departure,no label posted at door
+D034,2026-08-19,F0051,Pallet Load,mnager said skip
+D034,2026-08-19,F0051,Origin Departure,forgot
+D034,2026-08-19,F0062,Pallet Load,"added to my route today, nothing posted"
+D034,2026-08-19,F0062,Origin Departure,"new stop, no barcode installed yet"
+D034,2026-08-20,F0029,Pallet Load,looked everywhere no bc
+D034,2026-08-20,F0029,Origin Departure,nothing to scan at this stop
+D034,2026-08-20,F0101,Pallet Load,label not there
+D034,2026-08-20,F0101,Origin Departure,msp sign gone
+D034,2026-08-21,F0029,Pallet Load,barcode gone
+D034,2026-08-21,F0029,Origin Departure,msp sign gone
+D034,2026-08-21,F0062,Pallet Load,first week at this location no label on dock
+D034,2026-08-21,F0062,Origin Departure,location added yesterday no barcode
+D034,2026-08-21,F0098,Pallet Load,dock crowded
+D034,2026-08-21,F0098,Origin Departure,had to go
+D034,2026-08-22,F0029,Pallet Load,msp sign gone
+D034,2026-08-22,F0029,Origin Departure,msp missing again
+D034,2026-08-22,F0070,Pallet Load,had o go
+D034,2026-08-22,F0070,Origin Departure,will scan next time
+D034,2026-08-22,F0101,Pallet Load,msp sign gone
+D034,2026-08-22,F0101,Origin Departure,looked everywhere no bc
+D034,2026-08-23,F0029,Pallet Load,barcode missing from wall
+D034,2026-08-23,F0029,Origin Departure,no scan tag at this location
+D034,2026-08-23,F0062,Pallet Load,"added to my route today, nothing posted"
+D034,2026-08-23,F0062,Origin Departure,just started servicing thi stop
+D034,2026-08-23,F0101,Pallet Load,msp missing again
+D034,2026-08-23,F0101,Origin Departure,couldnt find msp label anywhere
+D034,2026-08-24,F0062,Pallet Load,"new stop, no bc installed yet"
+D034,2026-08-24,F0062,Origin Departure,brand new pickup point no scanner tag
+D034,2026-08-25,F0029,Pallet Load,msp missing again
+D034,2026-08-25,F0029,Origin Departure,wall where barcode should be is empty
+D034,2026-08-25,F0101,Pallet Load,barcod missing from wall
+D034,2026-08-25,F0101,Origin Departure,barcode gone
+D034,2026-08-26,F0062,Pallet Load,"new pickup, barcode not installed"
+D034,2026-08-26,F0062,Origin Departure,first week at this location no label on dock
+D034,2026-08-26,F0101,Pallet Load,no label posted at door
+D034,2026-08-26,F0101,Origin Departure,barcode missing frm wall
+D034,2026-08-27,F0029,Pallet Load,msp missing again
+D034,2026-08-27,F0029,Origin Departure,no label posted at door
+D034,2026-08-27,F0062,Pallet Load,new dock not labeled
+D034,2026-08-27,F0062,Origin Departure,location added yesterday no barcode
+D034,2026-08-27,F0101,Pallet Load,no scan tag at this location
+D034,2026-08-27,F0101,Origin Departure,msp missing again

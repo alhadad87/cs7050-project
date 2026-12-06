@@ -1,0 +1,2 @@
+raw_rows,duplicates_removed,rejected,timestamps_imputed,fact_rows,balanced,runtime_sec
+65463,648,0,324,64815,True,7.5

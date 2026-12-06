@@ -1,0 +1,301 @@
+facility_id,facility_name,month_name,scans,compliance_pct
+F0012,New Kellystad Post Office,July,114,0.0
+F0012,New Kellystad Post Office,August,122,0.0
+F0013,Lake Chad Post Office,July,124,0.0
+F0013,Lake Chad Post Office,August,114,0.0
+F0029,Daviston Post Office,July,108,0.0
+F0029,Daviston Post Office,August,128,0.0
+F0061,East Jamesside Post Office,July,114,0.0
+F0061,East Jamesside Post Office,August,122,0.0
+F0062,Taylorburgh Post Office,July,154,0.0
+F0062,Taylorburgh Post Office,August,122,0.0
+F0078,South David Post Office,July,128,0.0
+F0078,South David Post Office,August,106,0.0
+F0092,West Juan Post Office,July,136,0.0
+F0092,West Juan Post Office,August,128,0.0
+F0101,South David Post Office,July,96,0.0
+F0101,South David Post Office,August,114,0.0
+F0108,West Erik Post Office,July,144,0.0
+F0108,West Erik Post Office,August,96,0.0
+F0123,West Ryan Post Office,July,122,0.0
+F0123,West Ryan Post Office,August,128,0.0
+F0144,South Dennismouth Post Office,July,126,0.0
+F0144,South Dennismouth Post Office,August,114,0.0
+F0146,Rivasside Post Office,July,120,0.0
+F0146,Rivasside Post Office,August,130,0.0
+F0056,Sanchezfort Post Office,July,128,78.13
+F0056,Sanchezfort Post Office,August,102,80.39
+F0021,Lake Mark Post Office,August,114,82.46
+F0007,Lake Roberto Post Office,August,96,85.42
+F0120,South Rachelborough Post Office,July,110,85.45
+F0033,Lake Nicoleview Post Office,July,124,85.48
+F0116,Sheilaville Post Office,August,116,87.93
+F0119,Samuelhaven Post Office,July,134,88.06
+F0128,Byrdburgh Post Office,August,120,88.33
+F0119,Samuelhaven Post Office,August,104,88.46
+F0120,South Rachelborough Post Office,August,122,88.52
+F0007,Lake Roberto Post Office,July,124,88.71
+F0011,Herrerafurt Post Office,July,128,89.06
+F0002,New Roberttown Post Office,August,112,89.29
+F0057,Leeville Post Office,July,94,89.36
+F0057,Leeville Post Office,August,116,89.66
+F0025,Wilkersonmouth Post Office,July,138,89.86
+F0048,Samuelhaven Post Office,July,120,90.0
+F0049,Martinezbury Post Office,August,100,90.0
+F0116,Sheilaville Post Office,July,124,90.32
+F0094,Williamview Post Office,August,126,90.48
+F0094,Williamview Post Office,July,106,90.57
+F0049,Martinezbury Post Office,July,110,90.91
+F0072,Mooreport Post Office,August,114,91.23
+F0110,East Lisa Post Office,August,114,91.23
+F0126,Richardport Post Office,July,114,91.23
+F0002,New Roberttown Post Office,July,138,91.3
+F0137,Carrland Post Office,August,118,91.53
+F0021,Lake Mark Post Office,July,124,91.94
+F0023,Adamsborough Post Office,July,126,92.06
+F0033,Lake Nicoleview Post Office,August,126,92.06
+F0023,Adamsborough Post Office,August,102,92.16
+F0128,Byrdburgh Post Office,July,128,92.19
+F0011,Herrerafurt Post Office,August,104,92.31
+F0110,East Lisa Post Office,July,108,92.59
+F0020,South Noah Post Office,August,110,92.73
+F0083,Lake Debbie Post Office,August,114,92.98
+F0124,Cindyville Post Office,July,114,92.98
+F0140,Rossberg Post Office,August,114,92.98
+F0044,East Donna Post Office,July,116,93.1
+F0136,North Brandon Post Office,July,116,93.1
+F0053,North Micheleland Post Office,August,88,93.18
+F0072,Mooreport Post Office,July,118,93.22
+F0025,Wilkersonmouth Post Office,August,120,93.33
+F0126,Richardport Post Office,August,92,93.48
+F0048,Samuelhaven Post Office,August,104,94.23
+F0001,East Jill Post Office,August,108,94.44
+F0010,Cassandraton Post Office,August,112,94.64
+F0090,Lake Lisaport Post Office,August,114,94.74
+F0095,North Cynthiaview Post Office,July,114,94.74
+F0083,Lake Debbie Post Office,July,116,94.83
+F0148,Greenbury Post Office,July,118,94.92
+F0133,Lake Christopher Post Office,August,128,95.31
+F0129,Richardtown Post Office,July,132,95.45
+F0098,Hoffmanville Post Office,August,98,95.92
+F0038,East Nathaniel Post Office,August,100,96.0
+F0080,South Dianeshire Post Office,August,100,96.0
+F0070,Saramouth Post Office,July,104,96.15
+F0122,New Saraside Post Office,July,106,96.23
+F0054,West Elizabeth Post Office,July,108,96.3
+F0134,Clarencebury Post Office,July,108,96.3
+F0125,Williamchester Post Office,August,110,96.36
+F0132,New Thomas Post Office,July,110,96.36
+F0022,East Lydiamouth Post Office,July,112,96.43
+F0077,Port Jacobland Post Office,August,112,96.43
+F0075,Shawhaven Post Office,August,116,96.55
+F0127,East Robert Post Office,August,116,96.55
+F0058,Gomezchester Post Office,August,118,96.61
+F0084,Stewartland Post Office,July,118,96.61
+F0104,West Kimberlychester Post Office,August,118,96.61
+F0028,Coxberg Post Office,July,120,96.67
+F0096,North Matthewberg Post Office,July,122,96.72
+F0043,North Jessicaland Post Office,August,124,96.77
+F0043,North Jessicaland Post Office,July,126,96.83
+F0070,Saramouth Post Office,August,128,96.88
+F0149,Katiehaven Post Office,July,128,96.88
+F0036,Teresaburgh Post Office,July,130,96.92
+F0004,Lake Debra Post Office,July,134,97.01
+F0041,West Natashaport Post Office,July,134,97.01
+F0045,West Allison Post Office,July,134,97.01
+F0147,Merrittfort Post Office,August,90,97.78
+F0074,Lake Leeton Post Office,July,92,97.83
+F0095,North Cynthiaview Post Office,August,92,97.83
+F0149,Katiehaven Post Office,August,92,97.83
+F0115,Frazierside Post Office,July,96,97.92
+F0003,East Jessetown Post Office,July,100,98.0
+F0009,North Noahstad Post Office,August,100,98.0
+F0036,Teresaburgh Post Office,August,100,98.0
+F0140,Rossberg Post Office,July,102,98.04
+F0005,Robinsonshire Post Office,July,104,98.08
+F0066,North Sarabury Post Office,August,104,98.08
+F0109,South Monicafort Post Office,July,104,98.08
+F0030,East Courtneychester Post Office,July,106,98.11
+F0068,Port Richard Post Office,July,106,98.11
+F0093,Lake Matthew Post Office,August,108,98.15
+F0105,East Michelle Post Office,August,108,98.15
+F0129,Richardtown Post Office,August,108,98.15
+F0009,North Noahstad Post Office,July,110,98.18
+F0014,Port Keith Post Office,August,110,98.18
+F0037,Port Colleenhaven Post Office,August,110,98.18
+F0045,West Allison Post Office,August,110,98.18
+F0102,Michaelton Post Office,August,110,98.18
+F0005,Robinsonshire Post Office,August,112,98.21
+F0027,Juliechester Post Office,July,112,98.21
+F0037,Port Colleenhaven Post Office,July,112,98.21
+F0076,North Susan Post Office,August,112,98.21
+F0118,North Candacestad Post Office,August,112,98.21
+F0148,Greenbury Post Office,August,112,98.21
+F0028,Coxberg Post Office,August,114,98.25
+F0060,North Richardmouth Post Office,July,114,98.25
+F0084,Stewartland Post Office,August,114,98.25
+F0103,Jasonbury Post Office,August,114,98.25
+F0105,East Michelle Post Office,July,114,98.25
+F0131,Stevenmouth Post Office,July,114,98.25
+F0014,Port Keith Post Office,July,116,98.28
+F0067,South Todd Post Office,August,116,98.28
+F0068,Port Richard Post Office,August,116,98.28
+F0100,Port Mikeside Post Office,August,116,98.28
+F0131,Stevenmouth Post Office,August,116,98.28
+F0019,New Jessica Post Office,August,118,98.31
+F0046,Brandtside Post Office,July,118,98.31
+F0046,Brandtside Post Office,August,118,98.31
+F0051,New Jeffrey Post Office,July,118,98.31
+F0051,New Jeffrey Post Office,August,118,98.31
+F0066,North Sarabury Post Office,July,118,98.31
+F0071,Rodneyside Post Office,August,118,98.31
+F0106,South Angel Post Office,July,118,98.31
+F0114,Michaelhaven Post Office,July,118,98.31
+F0139,Lake Heather Post Office,July,118,98.31
+F0147,Merrittfort Post Office,July,118,98.31
+F0010,Cassandraton Post Office,July,120,98.33
+F0076,North Susan Post Office,July,120,98.33
+F0079,New Brooke Post Office,July,120,98.33
+F0115,Frazierside Post Office,August,120,98.33
+F0040,New Mariotown Post Office,August,122,98.36
+F0063,Stevenland Post Office,July,122,98.36
+F0016,Ramirezstad Post Office,July,126,98.41
+F0098,Hoffmanville Post Office,July,126,98.41
+F0099,Lake Rebeccaside Post Office,August,126,98.41
+F0100,Port Mikeside Post Office,July,126,98.41
+F0112,North Donna Post Office,August,126,98.41
+F0138,Perryshire Post Office,July,126,98.41
+F0035,South Aaron Post Office,July,128,98.44
+F0077,Port Jacobland Post Office,July,128,98.44
+F0089,Bassport Post Office,July,128,98.44
+F0137,Carrland Post Office,July,128,98.44
+F0015,Port Jesseville Post Office,July,130,98.46
+F0052,Lake Crystalbury Post Office,July,130,98.46
+F0073,North Beth Post Office,July,130,98.46
+F0132,New Thomas Post Office,August,130,98.46
+F0102,Michaelton Post Office,July,134,98.51
+F0117,Gregoryview Post Office,July,134,98.51
+F0091,East Josephville Post Office,August,136,98.53
+F0097,Evanmouth Post Office,July,136,98.53
+F0127,East Robert Post Office,July,136,98.53
+F0090,Lake Lisaport Post Office,July,142,98.59
+F0133,Lake Christopher Post Office,July,142,98.59
+F0047,Lake Larry Post Office,August,144,98.61
+F0020,South Noah Post Office,July,148,98.65
+F0136,North Brandon Post Office,August,148,98.65
+F0000,North Judithbury Post Office,July,108,100.0
+F0000,North Judithbury Post Office,August,136,100.0
+F0001,East Jill Post Office,July,108,100.0
+F0003,East Jessetown Post Office,August,118,100.0
+F0004,Lake Debra Post Office,August,102,100.0
+F0006,Lisatown Post Office,July,120,100.0
+F0006,Lisatown Post Office,August,112,100.0
+F0008,Ericmouth Post Office,July,118,100.0
+F0008,Ericmouth Post Office,August,118,100.0
+F0015,Port Jesseville Post Office,August,112,100.0
+F0016,Ramirezstad Post Office,August,122,100.0
+F0017,West Michael Post Office,July,132,100.0
+F0017,West Michael Post Office,August,100,100.0
+F0018,Jacquelineland Post Office,July,118,100.0
+F0018,Jacquelineland Post Office,August,112,100.0
+F0019,New Jessica Post Office,July,136,100.0
+F0022,East Lydiamouth Post Office,August,114,100.0
+F0024,Jasonfort Post Office,July,126,100.0
+F0024,Jasonfort Post Office,August,94,100.0
+F0026,West Donald Post Office,July,124,100.0
+F0026,West Donald Post Office,August,94,100.0
+F0027,Juliechester Post Office,August,110,100.0
+F0030,East Courtneychester Post Office,August,104,100.0
+F0031,South Patrickmouth Post Office,July,124,100.0
+F0031,South Patrickmouth Post Office,August,102,100.0
+F0032,Tashatown Post Office,July,134,100.0
+F0032,Tashatown Post Office,August,106,100.0
+F0034,Danielchester Post Office,July,144,100.0
+F0034,Danielchester Post Office,August,106,100.0
+F0035,South Aaron Post Office,August,134,100.0
+F0038,East Nathaniel Post Office,July,102,100.0
+F0039,New Stephanie Post Office,July,104,100.0
+F0039,New Stephanie Post Office,August,126,100.0
+F0040,New Mariotown Post Office,July,120,100.0
+F0041,West Natashaport Post Office,August,112,100.0
+F0042,North John Post Office,July,118,100.0
+F0042,North John Post Office,August,118,100.0
+F0044,East Donna Post Office,August,94,100.0
+F0047,Lake Larry Post Office,July,126,100.0
+F0050,West Andrewside Post Office,July,116,100.0
+F0050,West Andrewside Post Office,August,104,100.0
+F0052,Lake Crystalbury Post Office,August,98,100.0
+F0053,North Micheleland Post Office,July,110,100.0
+F0054,West Elizabeth Post Office,August,120,100.0
+F0055,New David Post Office,July,118,100.0
+F0055,New David Post Office,August,102,100.0
+F0058,Gomezchester Post Office,July,118,100.0
+F0059,Shieldston Post Office,July,156,100.0
+F0059,Shieldston Post Office,August,130,100.0
+F0060,North Richardmouth Post Office,August,112,100.0
+F0063,Stevenland Post Office,August,102,100.0
+F0064,Mortonside Post Office,July,144,100.0
+F0064,Mortonside Post Office,August,116,100.0
+F0065,North Deniseside Post Office,July,118,100.0
+F0065,North Deniseside Post Office,August,102,100.0
+F0067,South Todd Post Office,July,104,100.0
+F0069,East Nicholasfurt Post Office,July,142,100.0
+F0069,East Nicholasfurt Post Office,August,90,100.0
+F0071,Rodneyside Post Office,July,114,100.0
+F0073,North Beth Post Office,August,110,100.0
+F0074,Lake Leeton Post Office,August,110,100.0
+F0075,Shawhaven Post Office,July,142,100.0
+F0079,New Brooke Post Office,August,130,100.0
+F0080,South Dianeshire Post Office,July,96,100.0
+F0081,Sarahborough Post Office,July,116,100.0
+F0081,Sarahborough Post Office,August,108,100.0
+F0082,Johnfurt Post Office,July,108,100.0
+F0082,Johnfurt Post Office,August,118,100.0
+F0085,South Christineshire Post Office,July,116,100.0
+F0085,South Christineshire Post Office,August,120,100.0
+F0086,North Amandahaven Post Office,July,124,100.0
+F0086,North Amandahaven Post Office,August,114,100.0
+F0087,Davidstad Post Office,July,114,100.0
+F0087,Davidstad Post Office,August,120,100.0
+F0088,East Mikeburgh Post Office,July,120,100.0
+F0088,East Mikeburgh Post Office,August,114,100.0
+F0089,Bassport Post Office,August,120,100.0
+F0091,East Josephville Post Office,July,106,100.0
+F0093,Lake Matthew Post Office,July,110,100.0
+F0096,North Matthewberg Post Office,August,112,100.0
+F0097,Evanmouth Post Office,August,120,100.0
+F0099,Lake Rebeccaside Post Office,July,102,100.0
+F0103,Jasonbury Post Office,July,118,100.0
+F0104,West Kimberlychester Post Office,July,130,100.0
+F0106,South Angel Post Office,August,146,100.0
+F0107,Kimberlychester Post Office,July,128,100.0
+F0107,Kimberlychester Post Office,August,78,100.0
+F0109,South Monicafort Post Office,August,102,100.0
+F0111,Baileybury Post Office,July,118,100.0
+F0111,Baileybury Post Office,August,120,100.0
+F0112,North Donna Post Office,July,128,100.0
+F0113,Murphyland Post Office,July,122,100.0
+F0113,Murphyland Post Office,August,116,100.0
+F0114,Michaelhaven Post Office,August,114,100.0
+F0117,Gregoryview Post Office,August,114,100.0
+F0118,North Candacestad Post Office,July,116,100.0
+F0121,Bradleychester Post Office,July,138,100.0
+F0121,Bradleychester Post Office,August,106,100.0
+F0122,New Saraside Post Office,August,108,100.0
+F0124,Cindyville Post Office,August,128,100.0
+F0125,Williamchester Post Office,July,106,100.0
+F0130,Justinchester Post Office,July,124,100.0
+F0130,Justinchester Post Office,August,106,100.0
+F0134,Clarencebury Post Office,August,124,100.0
+F0135,Jeffreyborough Post Office,July,110,100.0
+F0135,Jeffreyborough Post Office,August,138,100.0
+F0138,Perryshire Post Office,August,92,100.0
+F0139,Lake Heather Post Office,August,114,100.0
+F0141,Port Michelleville Post Office,July,106,100.0
+F0141,Port Michelleville Post Office,August,102,100.0
+F0142,Robinsonhaven Post Office,July,142,100.0
+F0142,Robinsonhaven Post Office,August,120,100.0
+F0143,Williamsbury Post Office,July,130,100.0
+F0143,Williamsbury Post Office,August,116,100.0
+F0145,Stephaniemouth Post Office,July,112,100.0
+F0145,Stephaniemouth Post Office,August,114,100.0
