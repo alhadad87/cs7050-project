@@ -1,0 +1,25 @@
+note,note_category
+"this is a brand new account, they havent got a tag up",new_site
+"stop was only added monday, no msp exists yet",new_site
+"fresh location on my route, nobody installed a barcode",new_site
+"first pickup ever at this business, nothing to scan",new_site
+newly opened branch no scan point yet,new_site
+location onboarding still in progress,new_site
+there is no msp anywhere on the building,no_barcode
+the barcode plate has been removed,no_barcode
+scan point not present at this facility,no_barcode
+nothing mounted where the label goes,no_barcode
+somebody took the tag off the dock door,no_barcode
+"no tag to scan, wall is bare",no_barcode
+code is scuffed so badly it wont register,damaged_barcode
+sticker got soaked and the lines ran,damaged_barcode
+barcode is there but unreadable,damaged_barcode
+label snapped in half by a forklift,damaged_barcode
+"glare and scratches, reader fails every time",damaged_barcode
+the printed code is smeared,damaged_barcode
+didnt feel like walking back,unjustified
+"lunch break, skipped it",unjustified
+line of trucks behind me so i moved on,unjustified
+will do it tomorrow,unjustified
+eh,unjustified
+supervisor wasnt watching,unjustified
